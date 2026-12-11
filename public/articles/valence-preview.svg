@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <defs>
+    <radialGradient id="g3" cx="55%" cy="48%" r="55%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#07080d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="area3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="#07080d"/>
+  <circle cx="510" cy="260" r="280" fill="url(#g3)"/>
+  <g stroke="#fbbf24" stroke-opacity="0.09" stroke-width="1">
+    <line x1="120" y1="150" x2="840" y2="150"/>
+    <line x1="120" y1="240" x2="840" y2="240"/>
+    <line x1="120" y1="330" x2="840" y2="330"/>
+    <line x1="120" y1="420" x2="840" y2="420"/>
+  </g>
+  <path d="M 140 390 C 260 375, 340 330, 440 285 C 540 240, 650 220, 820 148 L 820 420 L 140 420 Z" fill="url(#area3)"/>
+  <path d="M 140 390 C 260 375, 340 330, 440 285 C 540 240, 650 220, 820 148" stroke="#fbbf24" stroke-width="3" fill="none"/>
+  <circle cx="440" cy="285" r="6" fill="#fef08a"/>
+  <circle cx="820" cy="148" r="7" fill="#fbbf24" stroke="#fffbeb" stroke-width="2"/>
+  <rect x="44" y="40" width="230" height="54" rx="12" fill="#12110d" stroke="#fbbf24" stroke-opacity="0.3"/>
+  <text x="64" y="63" fill="#fbbf24" font-family="monospace" font-size="11">BUSINESS · VALENCE OPS</text>
+  <text x="64" y="82" fill="#f8fafc" font-family="monospace" font-size="13" font-weight="600">LTV/CAC 4.8x · Payback 2.1m</text>
+</svg>

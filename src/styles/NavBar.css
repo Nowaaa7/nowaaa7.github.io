@@ -1,0 +1,458 @@
+.site-nav-wrap {
+  position: fixed;
+  top: clamp(18px, 1.5vw, 28px);
+  left: 0;
+  right: 0;
+  z-index: 1030;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  pointer-events: none;
+}
+
+/* Light dark container WITHOUT backdrop-filter so the child .nav-liquid-pill refracts freely */
+.site-nav-wrap .site-nav-desktop .lg-glass:not(.lg-tab-lens),
+.site-nav-wrap .site-nav-mobile .lg-glass:not(.lg-tab-lens) {
+  background: rgba(10, 12, 18, 0.45) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45) !important;
+}
+
+/* Desktop navigation cluster */
+.site-nav-desktop {
+  pointer-events: auto;
+  transition: opacity 0.25s ease;
+  animation: navDropIn 0.56s cubic-bezier(0.16, 1, 0.3, 1) 0.14s backwards;
+}
+
+@keyframes navDropIn {
+  from {
+    opacity: 0;
+    transform: translate3d(0, -10px, 0) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+.site-nav-toolbar {
+  gap: 10px;
+}
+
+/* Brand monogram button (NJ) */
+.site-nav-brand.lg-glass {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 38px;
+  min-width: 42px;
+  padding: 0 13px;
+  border-radius: 19px;
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: #f8fafc;
+  cursor: pointer;
+  user-select: none;
+  transition:
+    color 0.22s ease,
+    border-color 0.22s ease;
+}
+
+.site-nav-brand.lg-glass:hover {
+  color: #93c5fd;
+  border-color: rgba(255, 255, 255, 0.24) !important;
+}
+
+/* Parent TabBar container: NO backdrop-filter so .nav-liquid-pill refracts cleanly */
+.site-nav-tabbar {
+  --nav-tab-inset: 4px;
+  --nav-tab-height: 30px;
+  --nav-tab-min-width: 82px;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  height: calc(var(--nav-tab-height) + var(--nav-tab-inset) * 2);
+  padding: var(--nav-tab-inset);
+  border-radius: 999px;
+  background: rgba(10, 12, 18, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+  font-family: var(--font-sans);
+  font-weight: 500;
+  user-select: none;
+}
+
+/* True Liquid Glass active sliding pill (pure CSS) */
+.nav-liquid-pill {
+  position: absolute;
+  top: 4px;
+  bottom: 4px;
+  left: 0;
+  border-radius: 999px;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0;
+  will-change: transform, width;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.22) 0%,
+    rgba(59, 130, 246, 0.14) 50%,
+    rgba(255, 255, 255, 0.05) 100%
+  );
+  -webkit-backdrop-filter: blur(18px) saturate(210%) brightness(1.15);
+  backdrop-filter: blur(18px) saturate(210%) brightness(1.15);
+  border: 1px solid rgba(255, 255, 255, 0.38);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.65),
+    inset 0 -1.5px 2px rgba(59, 130, 246, 0.35),
+    0 8px 20px rgba(0, 0, 0, 0.45);
+  transition:
+    transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    width 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.2s ease;
+}
+
+.nav-liquid-pill.is-ready {
+  opacity: 1;
+}
+
+.site-nav-tab-btn {
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--nav-tab-min-width);
+  height: var(--nav-tab-height);
+  padding: 0 14px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  color: rgba(203, 213, 225, 0.74);
+  cursor: pointer;
+  white-space: nowrap;
+  -webkit-tap-highlight-color: transparent;
+  transition: color 0.22s ease;
+}
+
+.site-nav-tab-btn:hover {
+  color: rgba(255, 255, 255, 0.94);
+}
+
+.site-nav-tab-btn.is-active {
+  color: #ffffff;
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.45);
+}
+
+.site-nav-tab-btn:focus-visible {
+  outline: 2px solid rgba(59, 130, 246, 0.65);
+  outline-offset: -2px;
+}
+
+/* Match the right action capsule height to the TabBar (38px) */
+.site-nav-toolbar .lg-toolbar-group.lg-glass {
+  height: 38px;
+  border-radius: 19px;
+  padding: 0 6px;
+  gap: 2px;
+}
+
+.site-nav-toolbar .lg-toolbar-item {
+  min-width: 32px;
+  height: 30px;
+  padding: 0 7px;
+  border-radius: 15px;
+  color: rgba(241, 245, 249, 0.84);
+  cursor: pointer;
+  transition:
+    color 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.site-nav-toolbar .lg-toolbar-item:hover {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Discreet FR / EN switch inside the right pill */
+.site-nav-lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 0 3px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: rgba(148, 163, 184, 0.72);
+  white-space: nowrap;
+}
+
+.site-nav-lang-switch .is-active {
+  color: #ffffff;
+  font-weight: 600;
+  text-shadow: 0 0 10px rgba(59, 130, 246, 0.55);
+}
+
+.site-nav-lang-sep {
+  opacity: 0.35;
+}
+
+/* Subtle separator before the FR / EN button inside the right toolbar group */
+.site-nav-toolbar .lg-toolbar-group.lg-glass .lg-toolbar-item:last-child {
+  position: relative;
+  margin-left: 5px;
+  padding-left: 10px;
+  padding-right: 9px;
+}
+
+.site-nav-toolbar .lg-toolbar-group.lg-glass .lg-toolbar-item:last-child::before {
+  content: "";
+  position: absolute;
+  left: -3px;
+  top: 7px;
+  bottom: 7px;
+  width: 1px;
+  background: rgba(255, 255, 255, 0.16);
+  pointer-events: none;
+}
+
+/* Slightly deepen container opacity once scrolled while keeping backdrop-filter off */
+.site-nav-desktop.is-scrolled .lg-glass:not(.lg-tab-lens),
+.site-nav-desktop.is-scrolled .site-nav-tabbar {
+  background: rgba(10, 12, 18, 0.62) !important;
+  border-color: rgba(255, 255, 255, 0.14) !important;
+}
+
+/* Copy confirmation toast pill */
+.site-nav-toast {
+  pointer-events: none;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: #ecfdf5;
+  background: rgba(15, 23, 42, 0.72);
+  border: 1px solid rgba(16, 185, 129, 0.45);
+  -webkit-backdrop-filter: blur(18px) saturate(180%);
+  backdrop-filter: blur(18px) saturate(180%);
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.26),
+    0 12px 28px rgba(0, 0, 0, 0.55);
+  animation: navToastIn 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes navToastIn {
+  from {
+    opacity: 0;
+    transform: translate3d(0, -6px, 0) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+/* Mobile menu hidden on desktop */
+.site-nav-mobile {
+  display: none;
+}
+
+/* Scale floating navbar comfortably on large desktop & 2K/4K screens */
+@media only screen and (min-width: 1600px) {
+  .site-nav-toolbar {
+    gap: 12px;
+  }
+
+  .site-nav-brand.lg-glass {
+    height: 46px;
+    min-width: 50px;
+    padding: 0 16px;
+    border-radius: 23px;
+    font-size: 13.5px;
+  }
+
+  .site-nav-tabbar {
+    --nav-tab-inset: 5px;
+    --nav-tab-height: 36px;
+    --nav-tab-min-width: 96px;
+  }
+
+  .nav-liquid-pill {
+    top: 5px;
+    bottom: 5px;
+  }
+
+  .site-nav-tab-btn {
+    font-size: 15px;
+    padding: 0 16px;
+  }
+
+  .site-nav-toolbar .lg-toolbar-group.lg-glass {
+    height: 46px;
+    border-radius: 23px;
+    padding: 0 7px;
+    gap: 4px;
+  }
+
+  .site-nav-toolbar .lg-toolbar-item {
+    min-width: 38px;
+    height: 36px;
+    border-radius: 18px;
+  }
+
+  .site-nav-toolbar .lg-toolbar-item svg {
+    width: 19px;
+    height: 19px;
+  }
+
+  .site-nav-lang-switch {
+    font-size: 12px;
+  }
+}
+
+@media only screen and (min-width: 2200px) {
+  .site-nav-brand.lg-glass {
+    height: 52px;
+    min-width: 56px;
+    border-radius: 26px;
+    font-size: 14.5px;
+  }
+
+  .site-nav-tabbar {
+    --nav-tab-inset: 6px;
+    --nav-tab-height: 40px;
+    --nav-tab-min-width: 112px;
+  }
+
+  .nav-liquid-pill {
+    top: 6px;
+    bottom: 6px;
+  }
+
+  .site-nav-tab-btn {
+    font-size: 16.5px;
+    padding: 0 18px;
+  }
+
+  .site-nav-toolbar .lg-toolbar-group.lg-glass {
+    height: 52px;
+    border-radius: 26px;
+    padding: 0 8px;
+    gap: 6px;
+  }
+
+  .site-nav-toolbar .lg-toolbar-item {
+    min-width: 42px;
+    height: 40px;
+    border-radius: 20px;
+  }
+
+  .site-nav-toolbar .lg-toolbar-item svg {
+    width: 21px;
+    height: 21px;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .site-nav-wrap {
+    top: 14px;
+    align-items: flex-end;
+    padding: 0 16px;
+  }
+
+  .site-nav-desktop {
+    display: none;
+  }
+
+  .site-nav-mobile {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    pointer-events: auto;
+    animation: navDropIn 0.52s cubic-bezier(0.16, 1, 0.3, 1) 0.14s backwards;
+  }
+
+  .site-nav-mobile-right {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .site-nav-mobile-lang.lg-glass {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 42px;
+    padding: 0 12px;
+    border-radius: 21px;
+    cursor: pointer;
+    user-select: none;
+  }
+
+  .site-nav-mobile .lg-button {
+    --lg-control-size: 42px;
+    color: #f8fafc;
+  }
+
+  .site-nav-mobile.is-scrolled .lg-button,
+  .site-nav-mobile.is-scrolled .site-nav-brand.lg-glass,
+  .site-nav-mobile.is-scrolled .site-nav-mobile-lang.lg-glass {
+    background: rgba(10, 12, 18, 0.62) !important;
+  }
+
+  .site-nav-mobile .site-nav-mobile-menu .lg-menu-card {
+    width: min(358px, calc(100vw - 32px));
+    border-radius: 22px;
+    font-family: var(--font-sans);
+    font-size: 15px;
+  }
+
+  .site-nav-mobile .site-nav-mobile-menu .lg-menu-content {
+    padding: 8px;
+  }
+
+  .site-nav-mobile .site-nav-mobile-menu .lg-menu-item {
+    min-height: 40px;
+    padding: 8px 14px;
+    gap: 12px;
+  }
+
+  .site-nav-mobile-menu .lg-menu-surface.lg-glass {
+    --lg-glass: rgba(15, 23, 42, 0.72);
+    --lg-blur: 18px;
+    --lg-saturate: 2;
+    --lg-rim-shine: 0.36;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-nav-desktop,
+  .site-nav-mobile {
+    animation: navFadeOnly 0.28s ease-out backwards;
+  }
+
+  .nav-liquid-pill {
+    transition: opacity 0.2s ease;
+  }
+
+  @keyframes navFadeOnly {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+}

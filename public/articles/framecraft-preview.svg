@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <defs>
+    <radialGradient id="g4" cx="50%" cy="50%" r="52%">
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#08070d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="540" fill="#08070d"/>
+  <circle cx="480" cy="270" r="270" fill="url(#g4)"/>
+  <rect x="190" y="128" width="580" height="284" rx="22" fill="#100d17" stroke="#f472b6" stroke-opacity="0.35" stroke-width="1.5"/>
+  <path d="M 225 178 L 225 156 L 247 156 M 735 178 L 735 156 L 713 156 M 225 362 L 225 384 L 247 384 M 735 362 L 735 384 L 713 384" stroke="#fbcfe8" stroke-opacity="0.65" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="480" cy="256" r="56" fill="#f472b6" fill-opacity="0.14" stroke="#f472b6" stroke-width="2"/>
+  <polygon points="468,236 504,256 468,276" fill="#fbcfe8"/>
+  <rect x="250" y="346" width="460" height="8" rx="4" fill="#ffffff" fill-opacity="0.1"/>
+  <rect x="250" y="346" width="286" height="8" rx="4" fill="#f472b6"/>
+  <rect x="44" y="40" width="256" height="54" rx="12" fill="#130e18" stroke="#f472b6" stroke-opacity="0.3"/>
+  <text x="64" y="63" fill="#f472b6" font-family="monospace" font-size="11">CRÉATION DE CONTENU · FRAMECRAFT</text>
+  <text x="64" y="82" fill="#f8fafc" font-family="monospace" font-size="13" font-weight="600">Hook 2s · 4K 60fps Pipeline</text>
+</svg>

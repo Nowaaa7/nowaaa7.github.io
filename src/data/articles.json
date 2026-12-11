@@ -1,0 +1,374 @@
+[
+  {
+    "id": "homelab-auto-heberge",
+    "title": "Home-Lab Auto-Hébergé",
+    "title_fr": "Home-Lab Auto-Hébergé",
+    "title_en": "Self-Hosted Home-Lab",
+    "subtitle": "Infrastructure · Proxmox & Docker",
+    "subtitle_fr": "Infrastructure · Proxmox & Docker",
+    "subtitle_en": "Infrastructure · Proxmox & Docker",
+    "date": "2026-03",
+    "summary": "Serveur Linux sous Proxmox et Docker hébergeant mes applications web, bases PostgreSQL et reverse proxy sécurisé.",
+    "description_fr": "Serveur Linux sous Proxmox et Docker hébergeant mes applications web, bases PostgreSQL et reverse proxy sécurisé.",
+    "description_en": "Linux server running Proxmox and Docker hosting my web apps, PostgreSQL databases, and a hardened reverse proxy.",
+    "tags": ["Linux", "Docker", "PostgreSQL", "Réseau"],
+    "tags_fr": ["Linux", "Docker", "PostgreSQL", "Réseau"],
+    "tags_en": ["Linux", "Docker", "PostgreSQL", "Networking"],
+    "externalUrl": "https://github.com/Nowaaa7",
+    "externalLabel": "Voir sur GitHub",
+    "externalLabel_fr": "Voir sur GitHub",
+    "externalLabel_en": "View on GitHub",
+    "artwork": "chip",
+    "accent": "#10b981",
+    "accentRgb": "16, 185, 129",
+    "blocks": [
+      {
+        "id": "hl-1",
+        "type": "text",
+        "text": "Déploiement complet d'un **Home-Lab Linux** virtualisé sous **Proxmox VE** et conteneurisé avec **Docker**, conçu pour héberger mes services web, bases de données **PostgreSQL** et outils de supervision en autonomie."
+      },
+      {
+        "id": "hl-2",
+        "type": "image",
+        "src": "./articles/homelab-preview.svg",
+        "caption": "Architecture du Home-Lab : hyperviseur Proxmox, conteneurs Docker, PostgreSQL et reverse proxy TLS."
+      },
+      {
+        "id": "hl-3",
+        "type": "heading",
+        "text": "Points clés techniques"
+      },
+      {
+        "id": "hl-4",
+        "type": "list",
+        "items": [
+          "Virtualisation multi-VM sous `Proxmox` avec segmentation réseau et sauvegardes planifiées",
+          "Déploiement reproductible de stacks `Docker Compose` et bases `PostgreSQL` isolées",
+          "Exposition sécurisée via reverse proxy HTTPS/TLS, durcissement SSH et règles pare-feu"
+        ]
+      },
+      {
+        "id": "hl-5",
+        "type": "link",
+        "title": "Dépôts & configurations — GitHub Nowaaa7",
+        "url": "https://github.com/Nowaaa7",
+        "description": "Stacks Docker, scripts d'administration Linux et documentation d'infrastructure."
+      }
+    ],
+    "en": {
+      "blocks": [
+        {
+          "id": "hl-1",
+          "type": "text",
+          "text": "End-to-end deployment of a **Linux Home-Lab** virtualized on **Proxmox VE** and containerized with **Docker**, built to self-host web applications, **PostgreSQL** databases, and monitoring tools."
+        },
+        {
+          "id": "hl-2",
+          "type": "image",
+          "src": "./articles/homelab-preview.svg",
+          "caption": "Home-Lab architecture: Proxmox hypervisor, Docker containers, PostgreSQL, and TLS reverse proxy."
+        },
+        {
+          "id": "hl-3",
+          "type": "heading",
+          "text": "Key technical highlights"
+        },
+        {
+          "id": "hl-4",
+          "type": "list",
+          "items": [
+            "Multi-VM virtualization on `Proxmox` with network segmentation and scheduled backups",
+            "Reproducible `Docker Compose` stacks and isolated `PostgreSQL` instances",
+            "Secure exposure through an HTTPS/TLS reverse proxy, SSH hardening, and firewall policies"
+          ]
+        },
+        {
+          "id": "hl-5",
+          "type": "link",
+          "title": "Repositories & configs — GitHub Nowaaa7",
+          "url": "https://github.com/Nowaaa7",
+          "description": "Docker stacks, Linux administration scripts, and infrastructure documentation."
+        }
+      ]
+    }
+  },
+  {
+    "id": "moteur-indexation-tcp",
+    "title": "Moteur d'Indexation Client-Serveur TCP",
+    "title_fr": "Moteur d'Indexation Client-Serveur TCP",
+    "title_en": "Client-Server TCP Indexing Engine",
+    "subtitle": "Développement Réseau · Python",
+    "subtitle_fr": "Développement Réseau · Python",
+    "subtitle_en": "Network Programming · Python",
+    "date": "2026-02",
+    "summary": "Application réseau en Python avec protocole binaire 4 octets, CLI complète et interface web glisser-déposer.",
+    "description_fr": "Application réseau en Python avec protocole binaire 4 octets, CLI complète et interface web glisser-déposer.",
+    "description_en": "Python network application featuring a 4-byte binary framing protocol, full CLI client, and drag-and-drop web GUI.",
+    "tags": ["Python", "Sockets TCP", "Web GUI"],
+    "tags_fr": ["Python", "Sockets TCP", "Web GUI"],
+    "tags_en": ["Python", "TCP Sockets", "Web GUI"],
+    "externalUrl": "https://github.com/Nowaaa7",
+    "externalLabel": "Voir sur GitHub",
+    "externalLabel_fr": "Voir sur GitHub",
+    "externalLabel_en": "View on GitHub",
+    "artwork": "cube",
+    "accent": "#f59e0b",
+    "accentRgb": "245, 158, 11",
+    "blocks": [
+      {
+        "id": "tcp-1",
+        "type": "text",
+        "text": "Conception d'un **moteur d'indexation client-serveur** en **Python** reposant sur des **sockets TCP** bas niveau avec un protocole binaire maison à en-tête de taille fixe sur **4 octets**."
+      },
+      {
+        "id": "tcp-2",
+        "type": "image",
+        "src": "./articles/tcp-indexer-preview.svg",
+        "caption": "Protocole binaire TCP à en-tête 4 octets reliant le client CLI et l'interface web au serveur d'indexation."
+      },
+      {
+        "id": "tcp-3",
+        "type": "heading",
+        "text": "Architecture & protocole"
+      },
+      {
+        "id": "tcp-4",
+        "type": "list",
+        "items": [
+          "Framing binaire fiable sur `4 octets` (`struct.pack`) garantissant l'intégrité des trames TCP",
+          "Client en ligne de commande (`CLI`) complet pour indexer, interroger et gérer les fichiers",
+          "Interface web légère avec glisser-déposer connectée directement au serveur d'indexation"
+        ]
+      },
+      {
+        "id": "tcp-5",
+        "type": "link",
+        "title": "Code source & documentation — GitHub Nowaaa7",
+        "url": "https://github.com/Nowaaa7",
+        "description": "Implémentation serveur TCP, protocole binaire et interface web."
+      }
+    ],
+    "en": {
+      "blocks": [
+        {
+          "id": "tcp-1",
+          "type": "text",
+          "text": "Built a **client-server indexing engine** in **Python** over low-level **TCP sockets** using a custom **4-byte fixed-header** binary framing protocol."
+        },
+        {
+          "id": "tcp-2",
+          "type": "image",
+          "src": "./articles/tcp-indexer-preview.svg",
+          "caption": "4-byte binary TCP protocol bridging both the CLI client and drag-and-drop web GUI to the index server."
+        },
+        {
+          "id": "tcp-3",
+          "type": "heading",
+          "text": "Architecture & protocol"
+        },
+        {
+          "id": "tcp-4",
+          "type": "list",
+          "items": [
+            "Reliable `4-byte` binary length framing (`struct.pack`) guaranteeing clean TCP message boundaries",
+            "Full-featured command-line (`CLI`) client for indexing, querying, and managing documents",
+            "Lightweight drag-and-drop web interface connected directly to the indexing server"
+          ]
+        },
+        {
+          "id": "tcp-5",
+          "type": "link",
+          "title": "Source code & docs — GitHub Nowaaa7",
+          "url": "https://github.com/Nowaaa7",
+          "description": "TCP server implementation, binary framing protocol, and web interface."
+        }
+      ]
+    }
+  },
+  {
+    "id": "pipelines-veille-cyber",
+    "title": "Pipelines d'Automatisation & Veille Cyber",
+    "title_fr": "Pipelines d'Automatisation & Veille Cyber",
+    "title_en": "Automation & Cyber Watch Pipelines",
+    "subtitle": "Automatisation · n8n & API REST",
+    "subtitle_fr": "Automatisation · n8n & API REST",
+    "subtitle_en": "Automation · n8n & REST API",
+    "date": "2026-01",
+    "summary": "Workflows automatisés sous n8n collectant et résumant les flux RSS cybersécurité vers Discord via webhooks.",
+    "description_fr": "Workflows automatisés sous n8n collectant et résumant les flux RSS cybersécurité vers Discord via webhooks.",
+    "description_en": "Automated n8n workflows collecting and summarizing cybersecurity RSS feeds to Discord via webhooks.",
+    "tags": ["n8n", "API REST", "Linux"],
+    "tags_fr": ["n8n", "API REST", "Linux"],
+    "tags_en": ["n8n", "REST API", "Linux"],
+    "externalUrl": "https://github.com/Nowaaa7",
+    "externalLabel": "Voir sur GitHub",
+    "externalLabel_fr": "Voir sur GitHub",
+    "externalLabel_en": "View on GitHub",
+    "artwork": "orb",
+    "accent": "#8b5cf6",
+    "accentRgb": "139, 92, 246",
+    "blocks": [
+      {
+        "id": "cw-1",
+        "type": "text",
+        "text": "Mise en place de **pipelines automatisés sous n8n** auto-hébergés sur Linux pour assurer une **veille cybersécurité** continue, filtrer les alertes critiques et publier des synthèses propres sur **Discord**."
+      },
+      {
+        "id": "cw-2",
+        "type": "image",
+        "src": "./articles/cyber-watch-preview.svg",
+        "caption": "Chaîne n8n : collecte des flux RSS cybersécurité, filtrage/résumé et diffusion via webhooks Discord."
+      },
+      {
+        "id": "cw-3",
+        "type": "heading",
+        "text": "Fonctionnement du pipeline"
+      },
+      {
+        "id": "cw-4",
+        "type": "list",
+        "items": [
+          "Agrégation planifiée de flux `RSS` (CERT-FR, bulletins CVE, actualités sécurité)",
+          "Dédoublonnage, enrichissement via `API REST` et mise en forme concise des alertes",
+          "Diffusion automatique vers des salons dédiés via `webhooks Discord`"
+        ]
+      },
+      {
+        "id": "cw-5",
+        "type": "link",
+        "title": "Workflows & scripts — GitHub Nowaaa7",
+        "url": "https://github.com/Nowaaa7",
+        "description": "Templates n8n, connecteurs API REST et déploiement Docker."
+      }
+    ],
+    "en": {
+      "blocks": [
+        {
+          "id": "cw-1",
+          "type": "text",
+          "text": "Deployed self-hosted **n8n automation pipelines** on Linux to run continuous **cybersecurity threat watch**, filter critical advisories, and push concise digests to **Discord**."
+        },
+        {
+          "id": "cw-2",
+          "type": "image",
+          "src": "./articles/cyber-watch-preview.svg",
+          "caption": "n8n workflow: cybersecurity RSS ingestion, deduplication/summarization, and Discord webhook delivery."
+        },
+        {
+          "id": "cw-3",
+          "type": "heading",
+          "text": "Pipeline overview"
+        },
+        {
+          "id": "cw-4",
+          "type": "list",
+          "items": [
+            "Scheduled ingestion of security `RSS` feeds (CERT-FR, CVE advisories, threat intel)",
+            "Deduplication, `REST API` enrichment, and structured alert formatting",
+            "Automated routing to dedicated channels via `Discord webhooks`"
+          ]
+        },
+        {
+          "id": "cw-5",
+          "type": "link",
+          "title": "Workflows & scripts — GitHub Nowaaa7",
+          "url": "https://github.com/Nowaaa7",
+          "description": "n8n templates, REST API connectors, and Docker deployment."
+        }
+      ]
+    }
+  },
+  {
+    "id": "infrastructure-reseau-multi-sites",
+    "title": "Infrastructure Réseau Multi-Sites",
+    "title_fr": "Infrastructure Réseau Multi-Sites",
+    "title_en": "Multi-Site Network Infrastructure",
+    "subtitle": "Réseaux & Sécurité · Cisco IOS & AD",
+    "subtitle_fr": "Réseaux & Sécurité · Cisco IOS & AD",
+    "subtitle_en": "Networks & Security · Cisco IOS & AD",
+    "date": "2025-12",
+    "summary": "Déploiement d'un environnement d'entreprise complet : Active Directory, DNS Bind9, DHCP, routage OSPF et filtrage pare-feu.",
+    "description_fr": "Déploiement d'un environnement d'entreprise complet : Active Directory, DNS Bind9, DHCP, routage OSPF et filtrage pare-feu.",
+    "description_en": "Full enterprise environment deployment: Active Directory, Bind9 DNS, DHCP, OSPF dynamic routing, and firewall filtering.",
+    "tags": ["Cisco IOS", "OSPF", "Active Directory"],
+    "tags_fr": ["Cisco IOS", "OSPF", "Active Directory"],
+    "tags_en": ["Cisco IOS", "OSPF", "Active Directory"],
+    "externalUrl": "https://github.com/Nowaaa7",
+    "externalLabel": "Voir sur GitHub",
+    "externalLabel_fr": "Voir sur GitHub",
+    "externalLabel_en": "View on GitHub",
+    "artwork": "shield",
+    "accent": "#06b6d4",
+    "accentRgb": "6, 182, 212",
+    "blocks": [
+      {
+        "id": "ni-1",
+        "type": "text",
+        "text": "Conception et déploiement d'une **infrastructure réseau multi-sites** d'entreprise intégrant services d'annuaire **Active Directory**, résolution **DNS Bind9**, attribution **DHCP**, routage dynamique **OSPF** et **filtrage pare-feu**."
+      },
+      {
+        "id": "ni-2",
+        "type": "image",
+        "src": "./articles/network-infra-preview.svg",
+        "caption": "Topologie multi-sites : cœur OSPF, cloisonnement VLAN, Active Directory, Bind9 et filtrage ACL."
+      },
+      {
+        "id": "ni-3",
+        "type": "heading",
+        "text": "Services & sécurité déployés"
+      },
+      {
+        "id": "ni-4",
+        "type": "list",
+        "items": [
+          "Segmentation par `VLAN`, commutation `STP` et routage dynamique `OSPF` sous `Cisco IOS`",
+          "Administration centralisée `Windows Server / Active Directory`, `DNS Bind9` et `DHCP`",
+          "Politique de filtrage pare-feu / `ACL` et validation des flux par capture `Wireshark`"
+        ]
+      },
+      {
+        "id": "ni-5",
+        "type": "link",
+        "title": "Topologies & configurations — GitHub Nowaaa7",
+        "url": "https://github.com/Nowaaa7",
+        "description": "Configurations Cisco IOS, schémas réseau et procédures de durcissement."
+      }
+    ],
+    "en": {
+      "blocks": [
+        {
+          "id": "ni-1",
+          "type": "text",
+          "text": "Designed and deployed a complete **multi-site enterprise network** integrating **Active Directory**, **Bind9 DNS**, **DHCP**, dynamic **OSPF** routing, and **firewall filtering**."
+        },
+        {
+          "id": "ni-2",
+          "type": "image",
+          "src": "./articles/network-infra-preview.svg",
+          "caption": "Multi-site topology: OSPF core, VLAN segmentation, Active Directory, Bind9, and ACL filtering."
+        },
+        {
+          "id": "ni-3",
+          "type": "heading",
+          "text": "Deployed services & security"
+        },
+        {
+          "id": "ni-4",
+          "type": "list",
+          "items": [
+            "`VLAN` segmentation, `STP` switching, and `OSPF` dynamic routing on `Cisco IOS`",
+            "Centralized `Windows Server / Active Directory`, `Bind9 DNS`, and `DHCP` services",
+            "Firewall / `ACL` filtering policies verified through `Wireshark` packet analysis"
+          ]
+        },
+        {
+          "id": "ni-5",
+          "type": "link",
+          "title": "Topologies & configs — GitHub Nowaaa7",
+          "url": "https://github.com/Nowaaa7",
+          "description": "Cisco IOS configs, network diagrams, and hardening procedures."
+        }
+      ]
+    }
+  }
+]

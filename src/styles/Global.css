@@ -1,0 +1,53 @@
+:root {
+  --dark-navy: #06070a;
+  --navy: #06070a;
+  --light-navy: #0f172a;
+  --lightest-navy: #1e293b;
+  --navy-shadow: rgba(6, 7, 10, 0.92);
+  --slate: #94a3b8;
+  --light-slate: #cbd5e1;
+  --lightest-slate: #f8fafc;
+  --white: #ffffff;
+  --green-bright: #3b82f6;
+  --green-tint: rgba(59, 130, 246, 0.12);
+  --accent-blue: #3b82f6;
+  --accent-blue-deep: #1d4ed8;
+  --accent-blue-surface: #0f172a;
+  --accent-cyan: #3b82f6;
+  --accent-cyan-soft: rgba(59, 130, 246, 0.12);
+  --accent-cyan-border: rgba(59, 130, 246, 0.28);
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
+  --font-display: "NTR", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --yellow: #f8fafc;
+}
+
+/* Harmonize Glisse Liquid Glass optics with deep obsidian + technical cobalt blue */
+[data-theme="dark"] {
+  --lg-fill: #3b82f6;
+  --lg-ring: rgba(59, 130, 246, 0.55);
+  --lg-glass: rgba(15, 23, 42, 0.46);
+  --lg-glass-active: rgba(29, 78, 216, 0.32);
+  --lg-field-glass: rgba(15, 23, 42, 0.36);
+  --lg-field-glass-active: rgba(30, 41, 59, 0.56);
+  --lg-field-saturate: 1.8;
+  --lg-field-gain: 1.12;
+  --lg-field-shine: 0.4;
+  --lg-field-outline: rgba(255, 255, 255, 0.14);
+  --lg-edge: rgba(255, 255, 255, 0.16);
+  --lg-rim-shine: 0.34;
+  --lg-tab-well: rgba(255, 255, 255, 0.08);
+  --lg-surface: rgba(10, 14, 24, 0.78);
+  --lg-shadow: rgba(0, 0, 0, 0.72);
+}
+
+/* Keep optical refraction active on article topbar when Windows disables OS transparency */
+@media (prefers-reduced-transparency: reduce) {
+  .article-topbar-wrap .lg-glass:not(.lg-tab-lens):not([data-variant="filled"]):not([data-within]):not([data-drawn="whole"]) {
+    background-color: var(--lg-glass);
+    background-image: var(--lg-rim, none);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    backdrop-filter: blur(20px) saturate(180%);
+  }
+}

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <defs>
+    <radialGradient id="g2" cx="50%" cy="50%" r="52%">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#050811" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid2" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" stroke="#60a5fa" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="540" fill="#060912"/>
+  <rect width="960" height="540" fill="url(#grid2)"/>
+  <circle cx="480" cy="270" r="270" fill="url(#g2)"/>
+  <circle cx="480" cy="270" r="165" stroke="#60a5fa" stroke-opacity="0.24" stroke-dasharray="4 6" stroke-width="1.4"/>
+  <circle cx="480" cy="270" r="108" stroke="#93c5fd" stroke-opacity="0.34" stroke-width="1.4"/>
+  <g stroke="#60a5fa" stroke-opacity="0.4" stroke-width="1.4">
+    <line x1="480" y1="270" x2="315" y2="180"/>
+    <line x1="480" y1="270" x2="645" y2="180"/>
+    <line x1="480" y1="270" x2="315" y2="360"/>
+    <line x1="480" y1="270" x2="645" y2="360"/>
+  </g>
+  <path d="M 480 212 L 530 234 L 530 278 C 530 308 506 328 480 338 C 454 328 430 308 430 278 L 430 234 Z" fill="#0d172a" stroke="#60a5fa" stroke-width="2"/>
+  <circle cx="480" cy="274" r="14" fill="#60a5fa" fill-opacity="0.25" stroke="#bfdbfe" stroke-width="1.5"/>
+  <circle cx="315" cy="180" r="10" fill="#0b1324" stroke="#60a5fa" stroke-width="2"/>
+  <circle cx="645" cy="180" r="10" fill="#0b1324" stroke="#60a5fa" stroke-width="2"/>
+  <circle cx="315" cy="360" r="10" fill="#0b1324" stroke="#60a5fa" stroke-width="2"/>
+  <circle cx="645" cy="360" r="10" fill="#0b1324" stroke="#60a5fa" stroke-width="2"/>
+  <rect x="44" y="40" width="236" height="54" rx="12" fill="#0b1220" stroke="#60a5fa" stroke-opacity="0.28"/>
+  <text x="64" y="63" fill="#60a5fa" font-family="monospace" font-size="11">CYBER / RÉSEAUX · AEGIS MESH</text>
+  <text x="64" y="82" fill="#f8fafc" font-family="monospace" font-size="13" font-weight="600">mTLS + WireGuard · 0 leaks</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <defs>
+    <radialGradient id="tcpGlow" cx="50%" cy="52%" r="54%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.24"/>
+      <stop offset="62%" stop-color="#d97706" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#06070a" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="tcpGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" stroke="#f59e0b" stroke-opacity="0.075" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="540" fill="#06070a"/>
+  <rect width="960" height="540" fill="url(#tcpGrid)"/>
+  <circle cx="480" cy="285" r="270" fill="url(#tcpGlow)"/>
+
+  <rect x="44" y="40" width="292" height="54" rx="12" fill="#171209" stroke="#f59e0b" stroke-opacity="0.42"/>
+  <text x="64" y="63" fill="#fbbf24" font-family="monospace" font-size="11">RÉSEAU · INDEXATION CLIENT-SERVEUR</text>
+  <text x="64" y="82" fill="#f8fafc" font-family="monospace" font-size="13" font-weight="600">Python TCP · Frame 4-Byte Header</text>
+
+  <g stroke="#fbbf24" stroke-opacity="0.48" stroke-width="1.6">
+    <line x1="256" y1="230" x2="364" y2="285"/>
+    <line x1="256" y1="340" x2="364" y2="285"/>
+    <line x1="596" y1="285" x2="706" y2="285"/>
+  </g>
+
+  <rect x="96" y="196" width="160" height="68" rx="12" fill="#171209" stroke="#f59e0b" stroke-opacity="0.48"/>
+  <text x="176" y="226" text-anchor="middle" fill="#fde68a" font-family="monospace" font-size="11">CLIENT 01</text>
+  <text x="176" y="248" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="13.5" font-weight="600">CLI Python</text>
+
+  <rect x="96" y="306" width="160" height="68" rx="12" fill="#171209" stroke="#f59e0b" stroke-opacity="0.48"/>
+  <text x="176" y="336" text-anchor="middle" fill="#fde68a" font-family="monospace" font-size="11">CLIENT 02</text>
+  <text x="176" y="358" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="13.5" font-weight="600">Web GUI Drag&amp;Drop</text>
+
+  <rect x="364" y="226" width="232" height="118" rx="16" fill="#171209" stroke="#f59e0b" stroke-width="2"/>
+  <text x="480" y="256" text-anchor="middle" fill="#fbbf24" font-family="monospace" font-size="11">BINARY TCP PROTOCOL</text>
+  <rect x="384" y="272" width="64" height="48" rx="8" fill="#f59e0b" fill-opacity="0.26" stroke="#fbbf24"/>
+  <text x="416" y="294" text-anchor="middle" fill="#fffbeb" font-family="monospace" font-size="11">4 BYTES</text>
+  <text x="416" y="310" text-anchor="middle" fill="#fde68a" font-family="monospace" font-size="10">uint32</text>
+  <rect x="456" y="272" width="120" height="48" rx="8" fill="#06070a" stroke="#f59e0b" stroke-opacity="0.52"/>
+  <text x="516" y="294" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="11">PAYLOAD STREAM</text>
+  <text x="516" y="310" text-anchor="middle" fill="#fbbf24" font-family="monospace" font-size="10">UTF-8 / Binary</text>
+
+  <rect x="706" y="226" width="162" height="118" rx="16" fill="#171209" stroke="#fbbf24" stroke-opacity="0.58"/>
+  <text x="787" y="264" text-anchor="middle" fill="#fde68a" font-family="monospace" font-size="11">INDEX SERVER</text>
+  <text x="787" y="292" text-anchor="middle" fill="#f8fafc" font-family="monospace" font-size="13" font-weight="600">Sockets TCP</text>
+  <text x="787" y="316" text-anchor="middle" fill="#fbbf24" font-family="monospace" font-size="11">Search &amp; Sync</text>
+</svg>
